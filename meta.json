@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T21:55:19Z",
+  "generated": "2026-12-03T03:03:16Z",
   "source": "OpenAEDMap / OpenStreetMap contributors, ODbL 1.0",
   "countries": [
     "pl"
@@ -12,8 +12,8 @@
     "searchRadiusM": 1500
   },
   "maxTileEntries": 70,
-  "aedCount": 18627,
-  "cellCount": 23706,
+  "aedCount": 18692,
+  "cellCount": 23736,
   "cappedTiles": 101,
-  "droppedEntryCopies": 6211
+  "droppedEntryCopies": 6320
 }
